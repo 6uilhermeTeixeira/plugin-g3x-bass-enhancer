@@ -1,9 +1,9 @@
 Test project /home/ai-agent/plugins-audio/plugin-g3x-bass-enhancer/build-dsp
     Start 1: bassenhancerSweep
-1/2 Test #1: bassenhancerSweep ................   Passed    0.34 sec
+1/2 Test #1: bassenhancerSweep ................   Passed    0.30 sec
     Start 2: G3XBassEnhancerDSP
 2/2 Test #2: G3XBassEnhancerDSP ...............   Passed    0.01 sec
 
 100% tests passed, 0 tests failed out of 2
 
-Total Test time (real) =   0.35 sec
+Total Test time (real) =   0.32 sec
